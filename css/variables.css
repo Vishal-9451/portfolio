@@ -1,0 +1,83 @@
+/* ==========================================================================
+   variables.css
+   Design tokens for the portfolio. Every color, spacing, radius, shadow,
+   and timing value used across the site is defined once here.
+   ========================================================================== */
+
+:root {
+  /* ---- Color: core blues ---- */
+  --color-bg: #060b18;                 /* page background, near-black navy */
+  --color-bg-soft: #0a1226;             /* secondary section background */
+  --color-surface: rgba(255, 255, 255, 0.06);   /* glass panel fill */
+  --color-surface-strong: rgba(255, 255, 255, 0.1);
+  --color-border: rgba(255, 255, 255, 0.12);
+
+  --color-primary-900: #0b1f4d;
+  --color-primary-700: #1d3f91;
+  --color-primary-500: #2563eb;
+  --color-primary-400: #3b82f6;
+  --color-accent-400: #38bdf8;          /* cyan accent */
+  --color-accent-300: #7dd3fc;
+
+  --color-text-primary: #f1f5f9;
+  --color-text-secondary: #aab8d1;
+  --color-text-muted: #7587a8;
+
+  --color-success: #34d399;
+  --color-danger: #f87171;
+
+  /* ---- Gradients ---- */
+  --gradient-main: linear-gradient(135deg, #0b1f4d 0%, #1d3f91 45%, #38bdf8 100%);
+  --gradient-radial: radial-gradient(circle at 20% 20%, rgba(56, 189, 248, 0.18), transparent 55%),
+                      radial-gradient(circle at 80% 0%, rgba(37, 99, 235, 0.22), transparent 45%),
+                      radial-gradient(circle at 50% 100%, rgba(29, 63, 145, 0.25), transparent 55%);
+  --gradient-text: linear-gradient(120deg, #7dd3fc 0%, #60a5fa 45%, #38bdf8 100%);
+  --gradient-border: linear-gradient(135deg, rgba(125, 211, 252, 0.6), rgba(37, 99, 235, 0.1));
+
+  /* ---- Typography ---- */
+  --font-display: "Sora", "Segoe UI", sans-serif;
+  --font-body: "Inter", "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", "Consolas", monospace;
+
+  --fs-xs: 0.8rem;
+  --fs-sm: 0.925rem;
+  --fs-base: 1rem;
+  --fs-md: 1.15rem;
+  --fs-lg: 1.5rem;
+  --fs-xl: 2rem;
+  --fs-2xl: 2.75rem;
+  --fs-3xl: 3.75rem;
+
+  /* ---- Spacing scale ---- */
+  --space-2xs: 0.25rem;
+  --space-xs: 0.5rem;
+  --space-sm: 0.85rem;
+  --space-md: 1.5rem;
+  --space-lg: 2.5rem;
+  --space-xl: 4rem;
+  --space-2xl: 6rem;
+
+  /* ---- Radius ---- */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+
+  /* ---- Shadow ---- */
+  --shadow-sm: 0 4px 12px rgba(2, 8, 23, 0.35);
+  --shadow-md: 0 12px 32px rgba(2, 8, 23, 0.45);
+  --shadow-lg: 0 24px 60px rgba(2, 8, 23, 0.55);
+  --shadow-glow: 0 0 0 1px rgba(125, 211, 252, 0.25), 0 18px 40px rgba(37, 99, 235, 0.35);
+
+  /* ---- Layout ---- */
+  --container-max: 1180px;
+  --nav-height: 76px;
+
+  /* ---- Motion ---- */
+  --transition-fast: 180ms ease;
+  --transition-base: 320ms cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-slow: 600ms cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* ---- Glass effect ---- */
+  --glass-blur: blur(18px);
+}
